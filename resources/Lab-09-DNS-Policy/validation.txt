@@ -1,0 +1,10 @@
+PASS: PCAP read-back; IPv4, UDP and TCP checksums; DNS message parsing and policy pair invariants; TLS record framing, TCP sequence/ACK and OpenSSL plaintext roundtrip for DoT/DoH.
+Synthetic Ethernet/IP/transport; real OpenSSL TLS exchange; no real FTD/FMC or Wireshark/tshark execution.
+Plain DNS fixtures deterministic; TLS keys, handshake and encrypted PCAPs intentionally vary per generation.
+A_baseline_dns.pcap: 6 frames; SHA256=ba70e742cf02b606f845d5335e1b439f1f09fc3165551a00a1554fec29a1d254
+B_policy_inside.pcap: 12 frames; SHA256=4812c1b1ce4623a0eda6fa17bb213f5cd1de00957fbeb6330aa60a64ce47983d
+B_policy_outside.pcap: 4 frames; SHA256=22461976f6e773deb1925991216ab0bdd971d868159957674ab84b6fcb743566
+C_DoT.pcap: 29 frames; SHA256=c1534b0c3f983f89ee75a4136283e9fbb1eebf57017138241c2605498bb406ff
+D_DoH.pcap: 29 frames; SHA256=3052b49b1fb3d38eafe7cb569f2047097e2c65b51d6648579c3175d2981abe4a
+DoH_keys.log: SHA256=cdfb33daeaceb7822f70fb563a73c18b1e35a00d63224efe3848cd87b2ad40bf
+DoT_keys.log: SHA256=daefd86de8005550d05e5b26e4fbeb443319bc4a6c1685c84850c6db97181a51

@@ -1,0 +1,42 @@
+{
+  "access_policies": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "hosts": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "networks": {
+    "added": [
+      {
+        "id": "n3",
+        "name": "New-DMZ",
+        "type": "Network"
+      }
+    ],
+    "removed": [
+      {
+        "id": "n2",
+        "name": "Old-DMZ",
+        "type": "Network"
+      }
+    ],
+    "changed": [
+      {
+        "before": {
+          "id": "n1",
+          "name": "Inside",
+          "type": "Network"
+        },
+        "after": {
+          "id": "n1",
+          "name": "Inside-Renamed",
+          "type": "Network"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+PASS: mock authentication, pagination, read-only retrieval, secret exclusion, HTTPS enforcement. No live FMC contacted.
+PASS: offline comparison of sample inventories identifies one addition, one removal, one rename.

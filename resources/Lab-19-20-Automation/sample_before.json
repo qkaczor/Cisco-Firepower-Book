@@ -1,0 +1,19 @@
+{
+  "domain_uuid": "12345678-1234-1234-1234-123456789abc",
+  "objects": {
+    "networks": [
+      {
+        "id": "n1",
+        "name": "Inside",
+        "type": "Network"
+      },
+      {
+        "id": "n2",
+        "name": "Old-DMZ",
+        "type": "Network"
+      }
+    ],
+    "hosts": [],
+    "access_policies": []
+  }
+}

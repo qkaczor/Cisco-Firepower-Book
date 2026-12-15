@@ -1,0 +1,13 @@
+$ORIGIN lab.test.
+$TTL 60
+@ IN SOA ns.lab.test. hostmaster.lab.test. (1 3600 600 86400 60)
+@ IN NS ns.lab.test.
+ns IN A 198.51.100.20
+resolver IN A 198.51.100.20
+portal IN A 203.0.113.80
+portal IN AAAA 2001:db8::80
+monitor IN A 203.0.113.81
+blocked IN A 203.0.113.82
+drop IN A 203.0.113.83
+sinkhole IN A 203.0.113.84
+sinkhole IN AAAA 2001:db8::84

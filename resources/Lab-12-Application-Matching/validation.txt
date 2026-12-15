@@ -1,0 +1,8 @@
+Offline generation and independent PCAP structural validation
+TCP/IP checksums, sequence/ACK continuity, handshake/FIN, TLS record framing, cleartext HTTP and SNI checks: PASS
+TLS plaintext verified by actual OpenSSL client/server MemoryBIO exchanges: PASS
+No actual FTD, FMC, packet capture interface or Wireshark/tshark execution.
+http_tcp80.pcap: 11 frames, SHA256=cf6be7e3f3cdffb5701f8bfe3ccfbffaf7490933ef121a84452f64ffe924d50e
+http_tcp8080.pcap: 11 frames, SHA256=ed15eb2193cb084ff7c783c71cf59e78fa02287f4534ae81ba67ba2df2ad3422
+tls12_https.pcap: 25 frames, SHA256=83f1017c23552eb334f763bf76c735fa0ed433a469fd04fbf8cffae0d36f47e3
+tls13_https.pcap: 29 frames, SHA256=ad857875204d33282bd30713afe1d387efb8f1bba8179cee35d43fa92ce48888

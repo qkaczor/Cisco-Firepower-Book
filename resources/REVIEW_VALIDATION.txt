@@ -1,0 +1,8 @@
+COMPANION LAB RESOURCES — FINAL AUTHOR REVIEW 1
+OFFLINE VALIDATION
+PASS: original review package manifest verified. 23 PCAPs, 309 frames and 15 packet analysis views retained unchanged.
+PASS (prior offline validation): paired capture consistency, raw byte decoding, TLS framing, DNS and TCP checksums, PNG signature and file body, authenticated ESP fixture and packet highlights.
+PASS (prior Chromium test): capture selection, text filter, packet selection and byte highlights.
+PASS (re-run for complete book): mock FMC authentication, pagination and read-only inventory; offline inventory comparison detects one addition, one removal and one rename.
+Scope: live Wireshark/TShark, real FTD/FMC devices and reader-specific browser environments are excluded from the publication validation scope. Synthetic PCAPs are not appliance captures.
+All public download hosting and publication URL decisions are outside this archive.

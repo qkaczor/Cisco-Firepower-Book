@@ -1,0 +1,107 @@
+[
+  {
+    "figure": "05_ospf.png",
+    "pcap": "Lab-05-Routing/ospf_hello.pcap",
+    "frame": 1,
+    "description": "Hello; router ID 192.0.2.12",
+    "sha256": "56fb3d2ac6213d82ae4c0f3b361eef44b09bbd792dd4049742515c33712886bc"
+  },
+  {
+    "figure": "05_bgp.png",
+    "pcap": "Lab-05-Routing/bgp_open_update.pcap",
+    "frame": 12,
+    "description": "UPDATE (45 bytes)",
+    "sha256": "14c89072865a83fab0cc97f1b2a1f7f2b8dd586dd3beefda05663078621e32e0"
+  },
+  {
+    "figure": "06_pat_inside.png",
+    "pcap": "Lab-06-NAT-PAT/pcaps/A_dynamic_pat_inside.pcap",
+    "frame": 2,
+    "description": "49152 > 80 [SYN] Len=0",
+    "sha256": "aa0660e95cee196d723b47c5ceee552961b35c45caf0338145d21afcb9d396b7"
+  },
+  {
+    "figure": "06_pat_outside.png",
+    "pcap": "Lab-06-NAT-PAT/pcaps/A_dynamic_pat_outside.pcap",
+    "frame": 2,
+    "description": "49153 > 80 [SYN] Len=0",
+    "sha256": "f99fce9f95447f7c0bd92086655fda27fa457dc19dd324df843bae0b133bedd1"
+  },
+  {
+    "figure": "06_static_pat.png",
+    "pcap": "Lab-06-NAT-PAT/pcaps/B_static_pat_outside.pcap",
+    "frame": 1,
+    "description": "51000 > 18080 [SYN] Len=0",
+    "sha256": "828ac65ea5bf65563e5eefe945a190f5ac34a37932e4cd5977caa1c49a88238e"
+  },
+  {
+    "figure": "09_dns.png",
+    "pcap": "Lab-09-DNS-Policy/pcaps/B_policy_inside.pcap",
+    "frame": 10,
+    "description": "Reply 0x2004 A sinkhole.lab.test. 203.0.113.199",
+    "sha256": "4812c1b1ce4623a0eda6fa17bb213f5cd1de00957fbeb6330aa60a64ce47983d"
+  },
+  {
+    "figure": "09_dot.png",
+    "pcap": "Lab-09-DNS-Policy/pcaps/C_DoT.pcap",
+    "frame": 4,
+    "description": "ClientHello",
+    "sha256": "c1534b0c3f983f89ee75a4136283e9fbb1eebf57017138241c2605498bb406ff"
+  },
+  {
+    "figure": "09_doh.png",
+    "pcap": "Lab-09-DNS-Policy/pcaps/D_DoH.pcap",
+    "frame": 4,
+    "description": "ClientHello",
+    "sha256": "3052b49b1fb3d38eafe7cb569f2047097e2c65b51d6648579c3175d2981abe4a"
+  },
+  {
+    "figure": "11_file.png",
+    "pcap": "Lab-11-File-Inspection/file_type_mismatch_http.pcap",
+    "frame": 6,
+    "description": "HTTP/1.1 200 OK",
+    "sha256": "57e3d97346fc52ae04771d48ff3a458c00aeb7141cffd656da59faa7dcefa683"
+  },
+  {
+    "figure": "12_http.png",
+    "pcap": "Lab-12-Application-Matching/pcaps/http_tcp8080.pcap",
+    "frame": 4,
+    "description": "GET /training/status HTTP/1.1",
+    "sha256": "ed15eb2193cb084ff7c783c71cf59e78fa02287f4534ae81ba67ba2df2ad3422"
+  },
+  {
+    "figure": "12_tls12.png",
+    "pcap": "Lab-12-Application-Matching/pcaps/tls12_https.pcap",
+    "frame": 4,
+    "description": "ClientHello",
+    "sha256": "83f1017c23552eb334f763bf76c735fa0ed433a469fd04fbf8cffae0d36f47e3"
+  },
+  {
+    "figure": "12_tls.png",
+    "pcap": "Lab-12-Application-Matching/pcaps/tls13_https.pcap",
+    "frame": 4,
+    "description": "ClientHello",
+    "sha256": "ad857875204d33282bd30713afe1d387efb8f1bba8179cee35d43fa92ce48888"
+  },
+  {
+    "figure": "16_esp.png",
+    "pcap": "Lab-16-IPsec-VPN/esp_tunnel.pcap",
+    "frame": 1,
+    "description": "SPI=0x10010001, Seq=1",
+    "sha256": "f956a7543fb5589b46c9a5cc1d84b89452da989db141074c775e36880cdf7710"
+  },
+  {
+    "figure": "17_gap.png",
+    "pcap": "Lab-17-High-Availability/echo_gap.pcap",
+    "frame": 8,
+    "description": "Echo request, seq=5",
+    "sha256": "55fc0e363ab0abb10ed361081551bd8d5fa0382f1e759eed70fdca21019d64df"
+  },
+  {
+    "figure": "18_return.png",
+    "pcap": "Lab-06-NAT-PAT/pcaps/D_missing_return_inside.pcap",
+    "frame": 2,
+    "description": "8080 > 51001 [SYN,ACK] Len=0",
+    "sha256": "2f4c599685b042aa992c97ea8881e1662097019e8b4bb6dd9875b156bac2f025"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "spi": "0x10010001",
+    "source": "198.51.100.12",
+    "destination": "203.0.113.12",
+    "aes_key": "000102030405060708090a0b0c0d0e0f",
+    "salt": "a1b2c3d4",
+    "authentication_tag_bytes": 16
+  },
+  {
+    "spi": "0x10010002",
+    "source": "203.0.113.12",
+    "destination": "198.51.100.12",
+    "aes_key": "101112131415161718191a1b1c1d1e1f",
+    "salt": "a5b6c7d8",
+    "authentication_tag_bytes": 16
+  }
+]

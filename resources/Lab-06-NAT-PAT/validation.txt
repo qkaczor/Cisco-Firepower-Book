@@ -1,0 +1,14 @@
+Synthetic offline packets only; no FTD/FMC or Wireshark execution.
+PCAP parsing, IPv4/TCP checksums, tuple mapping, paired timing/TTL and sequence/ACK checks:
+A_dynamic_pat_inside.pcap: PASS; 22 frames; SHA256=aa0660e95cee196d723b47c5ceee552961b35c45caf0338145d21afcb9d396b7
+A_dynamic_pat_outside.pcap: PASS; 22 frames; SHA256=f99fce9f95447f7c0bd92086655fda27fa457dc19dd324df843bae0b133bedd1
+A_dynamic_pat: paired correlation PASS; unmatched inside IDs []
+B_static_pat_inside.pcap: PASS; 11 frames; SHA256=7b5e9829de7fb556bcd10cdc576fea6ba06af8a94a5602c2ff92e90dc1d3590b
+B_static_pat_outside.pcap: PASS; 11 frames; SHA256=828ac65ea5bf65563e5eefe945a190f5ac34a37932e4cd5977caa1c49a88238e
+B_static_pat: paired correlation PASS; unmatched inside IDs []
+C_identity_nat_inside.pcap: PASS; 11 frames; SHA256=77b905e08cefa734aa422dd9f6c60c5e962c1c62f003bf56370b345828ca024a
+C_identity_nat_outside.pcap: PASS; 11 frames; SHA256=98abbae85647f9fe95b2503da6f707cd5fadf249c2a18665896ad3b3027603b6
+C_identity_nat: paired correlation PASS; unmatched inside IDs []
+D_missing_return_inside.pcap: PASS; 4 frames; SHA256=2f4c599685b042aa992c97ea8881e1662097019e8b4bb6dd9875b156bac2f025
+D_missing_return_outside.pcap: PASS; 2 frames; SHA256=c051b65a2f9bb72c8b4dbccb58d0b3fcd897635122e262defacecf9acabdf50f
+D_missing_return: paired correlation PASS; unmatched inside IDs [2, 4]
